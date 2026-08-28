@@ -1,0 +1,14 @@
+{
+  "name": "offline-ops-toolkit-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "scan:privacy": "node scripts/privacy-scan.mjs",
+    "verify": "npm test && npm run scan:privacy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
